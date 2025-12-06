@@ -1,0 +1,429 @@
+/* MONITORING PAGE - COMPLETE STANDALONE STYLES */
+/* Reset and Base Styles */
+.monitor-body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar - Independent but Matching Design */
+.monitor-sidebar {
+    width: 250px;
+    background: green;
+    color: white;
+    height: 100vh;
+    padding: 20px 0;
+    position: fixed;
+}
+
+.monitor-logo {
+    width: 10px;
+    height: 60px;
+    margin: 0 auto 30px;
+    background-color: #34495e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.monitor-menu-item {
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.monitor-menu-item:hover {
+    background-color: #34495e;
+}
+
+.monitor-menu-icon {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.monitor-menu-active {
+    background-color: #3498db;
+}
+
+/* Main Content Area */
+.monitor-main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 20px;
+}
+
+/* Top Navigation */
+.monitor-top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.monitor-profile {
+    display: flex;
+    align-items: center;
+}
+
+.monitor-profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #3498db;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+/* Filter Controls */
+.monitor-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.monitor-filter-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.monitor-filter-label {
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.monitor-filter-select {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ecf0f1;
+    background: white;
+}
+
+.monitor-search {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-left: auto;
+}
+
+.monitor-search-input {
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    width: 200px;
+}
+
+/* Student Table */
+.monitor-table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.monitor-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.monitor-table th, 
+.monitor-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.monitor-table-header {
+    background-color: #f8f9fa;
+    color: #7f8c8d;
+    font-weight: 600;
+}
+
+.monitor-clickable-row {
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.monitor-clickable-row:hover {
+    background-color: #f8f9fa;
+}
+
+/* Status Indicators */
+.monitor-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.monitor-status-track {
+    background-color: #d5f5e3;
+    color: #27ae60;
+}
+
+.monitor-status-help {
+    background-color: #fdebd0;
+    color: #e67e22;
+}
+
+.monitor-status-risk {
+    background-color: #fadbd8;
+    color: #e74c3c;
+}
+
+/* Progress Indicators */
+.monitor-badge {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.monitor-badge-complete {
+    background: #27ae60;
+}
+
+.monitor-badge-progress {
+    background: #f39c12;
+}
+
+.monitor-badge-none {
+    background: #e74c3c;
+}
+
+/* Modal Styles */
+.monitor-modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 250px;
+    top: 0;
+    width: calc(100% - 250px);
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.monitor-modal-content {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    height: calc(100% - 40px);
+    overflow-y: auto;
+}
+
+.monitor-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ecf0f1;
+    margin-bottom: 20px;
+}
+
+.monitor-modal-close {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.monitor-modal-close:hover {
+    color: #333;
+}
+
+/* Tab System */
+.monitor-tabs {
+    display: flex;
+    border-bottom: 1px solid #ecf0f1;
+    margin-bottom: 20px;
+}
+
+.monitor-tab {
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #7f8c8d;
+    position: relative;
+}
+
+.monitor-tab-active {
+    color: #3498db;
+    font-weight: 600;
+}
+
+.monitor-tab-active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #3498db;
+}
+
+.monitor-tab-panel {
+    display: none;
+}
+
+/* Requirements View */
+.monitor-requirements {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.monitor-req-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.monitor-req-title {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.monitor-checklist {
+    list-style: none;
+    padding: 0;
+}
+
+.monitor-checklist-item {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+}
+
+.monitor-checklist-icon {
+    margin-right: 10px;
+    color: #27ae60;
+}
+
+/* DTR View */
+.monitor-dtr-controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.monitor-dtr-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.monitor-dtr-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.monitor-dtr-present {
+    background-color: #d5f5e3;
+    color: #27ae60;
+}
+
+.monitor-dtr-absent {
+    background-color: #fadbd8;
+    color: #e74c3c;
+}
+
+/* Journal View */
+.monitor-journal-entry {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+
+.monitor-journal-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.monitor-journal-date {
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.monitor-journal-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.monitor-journal-approved {
+    background-color: #d5f5e3;
+    color: #27ae60;
+}
+
+.monitor-journal-pending {
+    background-color: #fdebd0;
+    color: #e67e22;
+}
+
+/* Pagination */
+.monitor-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.monitor-page-controls {
+    display: flex;
+}
+
+.monitor-page-btn {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+    border: 1px solid #ecf0f1;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.monitor-page-active {
+    background: #3498db;
+    color: white;
+    border-color: #3498db;
+}

@@ -1,0 +1,317 @@
+/* Manage page inherits base styles from dash.css */
+
+/* ===== Add Department Form (Search-bar style) ===== */
+.add-dept-form {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    flex: 0 1 380px;
+}
+
+.add-dept-form input {
+    flex: 1;
+    padding: 10px 16px;
+    border: 1px solid var(--border-light, rgba(0,0,0,0.08));
+    border-right: none;
+    border-radius: 50px 0 0 50px;
+    background: var(--surface-primary, #fff);
+    font-size: 0.9rem;
+    color: var(--text-primary, #1f2937);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: all 0.2s ease;
+}
+
+.add-dept-form input::placeholder {
+    color: var(--text-muted, #9ca3af);
+}
+
+.add-dept-form input:focus {
+    outline: none;
+    border-color: var(--brand-green, #0da80d);
+    box-shadow: 0 0 0 3px rgba(13, 168, 13, 0.15), 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.add-dept-form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 0 50px 50px 0;
+    background: linear-gradient(135deg, #16a34a 0%, #0da80d 100%);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(13, 168, 13, 0.25);
+}
+
+.add-dept-form button:hover {
+    background: linear-gradient(135deg, #15803d 0%, #059669 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(13, 168, 13, 0.35);
+}
+
+.add-dept-form button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .add-dept-form {
+        flex: 1 1 100%;
+        margin-top: 12px;
+    }
+}
+
+/* Header, sidebar, main-container styles inherited from dash.css */
+
+/* ===== Department Cards ===== */
+.dept-card {
+    background: var(--surface-primary, #fff);
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    border: 1px solid var(--border-light, rgba(0,0,0,0.06));
+    margin-bottom: 16px;
+    overflow: hidden;
+    transition: all 0.25s ease;
+}
+
+.dept-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.dept-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: linear-gradient(135deg, rgba(13, 168, 13, 0.08) 0%, rgba(22, 163, 74, 0.04) 100%);
+    border-bottom: 1px solid rgba(13, 168, 13, 0.1);
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.dept-card-header h5 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary, #1f2937);
+}
+
+.dept-card-header .header-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.dept-card-body {
+    padding: 16px 20px;
+}
+
+.dept-card-body > strong {
+    font-size: 0.85rem;
+    color: var(--text-secondary, #6b7280);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Status Badges (refined) ===== */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.status-active {
+    background: rgba(16, 185, 129, 0.15);
+    color: #059669;
+}
+
+.status-inactive {
+    background: rgba(239, 68, 68, 0.12);
+    color: #dc2626;
+}
+
+/* ===== Program List ===== */
+.programs-list {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0 0;
+}
+
+.program-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    margin-bottom: 4px;
+    border-radius: 8px;
+    background: var(--surface-secondary, #f9fafb);
+    transition: all 0.2s ease;
+}
+
+.program-item:last-child {
+    margin-bottom: 0;
+}
+
+.program-item:hover {
+    background: rgba(13, 168, 13, 0.06);
+    transform: translateX(4px);
+}
+
+.program-item span {
+    font-size: 0.9rem;
+    color: var(--text-primary, #374151);
+}
+
+.program-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.program-actions .btn {
+    padding: 4px 8px;
+    font-size: 0.75rem;
+}
+
+.no-programs {
+    color: var(--text-muted, #9ca3af);
+    font-style: italic;
+    font-size: 0.85rem;
+    padding: 8px 0;
+}
+
+/* ===== Action Buttons (refined) ===== */
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-edit {
+    background: linear-gradient(135deg, #16a34a 0%, #0da80d 100%);
+    border: none;
+    color: #fff;
+}
+
+.btn-edit:hover {
+    background: linear-gradient(135deg, #15803d 0%, #059669 100%);
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(13, 168, 13, 0.3);
+}
+
+.btn-toggle {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: #059669;
+}
+
+.btn-toggle:hover {
+    background: rgba(16, 185, 129, 0.2);
+    border-color: rgba(16, 185, 129, 0.5);
+    color: #047857;
+}
+
+.btn-delete {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    color: #dc2626;
+}
+
+.btn-delete:hover {
+    background: rgba(239, 68, 68, 0.15);
+    border-color: rgba(239, 68, 68, 0.4);
+    color: #b91c1c;
+    transform: translateY(-1px);
+}
+
+.btn-add-program {
+    background: transparent;
+    border: 1px dashed rgba(13, 168, 13, 0.4);
+    color: var(--brand-green, #0da80d);
+    font-size: 0.8rem;
+    padding: 8px 14px;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+.btn-add-program:hover {
+    background: rgba(13, 168, 13, 0.06);
+    border-color: var(--brand-green, #0da80d);
+    color: #059669;
+}
+
+/* ===== Modal Enhancements ===== */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-light, rgba(0,0,0,0.06));
+    padding: 16px 20px;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border-light, rgba(0,0,0,0.06));
+    padding: 14px 20px;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+    .dept-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .dept-card-header .header-actions {
+        margin-top: 10px;
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .program-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .program-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
+
+/* ===== Section Header Extension ===== */
+.section-header.with-toolbar {
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.section-header.with-toolbar > div:first-child {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* ===== Alerts (tighter) ===== */
+.manage-alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Programs/Courses</title>
+    <link rel="stylesheet" href="../css/partner4a.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <img src="../image/PLSP.png" alt="Logo" class="header-logo">
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+        </div>
+        <div class="header-icons">
+            <a href="#"><i class="bi bi-bell"></i></a>
+            <a href="#"><i class="bi bi-person-circle"></i></a>
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <ul>
+                <li><a href="admindash.html"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+                <li><a href="documents.html"><i class="bi bi-folder"></i> Documents</a></li>
+                <li><a href="monitoring.html" class="active"><i class="bi bi-clipboard-data"></i> Monitoring</a></li>
+                <li><a href="partnership.html"><i class="bi bi-handshake"></i> Partnership</a></li>
+                <li><a href="login.html"><i class="bi bi-box-arrow-right"></i> Log Out</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <h1>Partner Companies</h1>
+            <div class="company-grid">
+                <!-- Company Cards -->
+                <div class="company-card" onclick="openCompanyModal('Tech Innovations Inc.', 'Technology', 'Tech Innovations Inc. is a leading technology company specializing in software development and AI solutions. We have been partnering with the university for 5 years, providing internship opportunities for students.')">
+                    <div class="company-name">Tech Innovations Inc.</div>
+                    <div class="company-industry">Technology</div>
+                    <div>15 students currently placed</div>
+                </div>
+
+                <div class="company-card" onclick="openCompanyModal('Green Earth Solutions', 'Environmental Services', 'Green Earth Solutions focuses on sustainable environmental practices and renewable energy solutions. Our partnership includes research collaborations and student placements.')">
+                    <div class="company-name">Green Earth Solutions</div>
+                    <div class="company-industry">Environmental Services</div>
+                    <div>8 students currently placed</div>
+                </div>
+
+                <div class="company-card" onclick="openCompanyModal('Global Finance Partners', 'Financial Services', 'A multinational financial services company offering internships in accounting, finance, and business analytics.')">
+                    <div class="company-name">Global Finance Partners</div>
+                    <div class="company-industry">Financial Services</div>
+                    <div>12 students currently placed</div>
+                </div>
+
+                <div class="company-card" onclick="openCompanyModal('HealthCare Plus', 'Healthcare', 'Healthcare provider with partnerships in nursing, medical technology, and healthcare administration programs.')">
+                    <div class="company-name">HealthCare Plus</div>
+                    <div class="company-industry">Healthcare</div>
+                    <div>20 students currently placed</div>
+                </div>
+
+                <div class="company-card" onclick="openCompanyModal('Creative Minds Agency', 'Marketing', 'Digital marketing agency specializing in social media, content creation, and brand strategy.')">
+                    <div class="company-name">Creative Minds Agency</div>
+                    <div class="company-industry">Marketing</div>
+                    <div>5 students currently placed</div>
+                </div>
+
+                <div class="company-card" onclick="openCompanyModal('Data Systems Corp', 'Data Analytics', 'Provider of big data solutions and analytics services with a strong internship program for IT students.')">
+                    <div class="company-name">Data Systems Corp</div>
+                    <div class="company-industry">Data Analytics</div>
+                    <div>10 students currently placed</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Company Modal -->
+    <div class="modal-overlay" id="companyModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="company-details">
+                <h2 id="modalCompanyName">Company Name</h2>
+                <div class="company-industry" id="modalCompanyIndustry">Industry</div>
+                <div class="company-description" id="modalCompanyDescription">
+                    Company description will appear here.
+                </div>
+
+                <div class="files-section">
+                    <h3>Documents & Files</h3>
+                    <div class="file-item">
+                        <i class="bi bi-file-earmark-pdf file-icon"></i>
+                        <span>Partnership Agreement.pdf</span>
+                    </div>
+                    <div class="file-item">
+                        <i class="bi bi-file-earmark-word file-icon"></i>
+                        <span>Internship Requirements.docx</span>
+                    </div>
+                    <div class="file-item">
+                        <i class="bi bi-file-earmark-excel file-icon"></i>
+                        <span>Student Performance.xlsx</span>
+                    </div>
+                </div>
+
+                <div class="students-section">
+                    <h3>Current Students</h3>
+                    <div class="student-list" id="studentList">
+                        <!-- Student cards will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student Modal -->
+    <div class="modal-overlay" id="studentModal">
+        <div class="modal-content student-modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="student-details">
+                <div class="student-avatar" id="studentAvatar">JD</div>
+                <div class="student-info">
+                    <h3 id="studentFullName">John Doe</h3>
+                    <div class="detail-row">
+                        <div class="detail-label">Program:</div>
+                        <div class="detail-value" id="studentProgram">Computer Science</div>
+                    </div>
+                    <div class="detail-row">
+                        <div class="detail-label">Year Level:</div>
+                        <div class="detail-value" id="studentYear">3rd Year</div>
+                    </div>
+                    <div class="detail-row">
+                        <div class="detail-label">Email:</div>
+                        <div class="detail-value" id="studentEmail">john.doe@university.edu</div>
+                    </div>
+                    <div class="detail-row">
+                        <div class="detail-label">Phone:</div>
+                        <div class="detail-value" id="studentPhone">+1 (555) 123-4567</div>
+                    </div>
+                    <div class="detail-row">
+                        <div class="detail-label">Start Date:</div>
+                        <div class="detail-value" id="studentStart">June 1, 2023</div>
+                    </div>
+                    <div class="detail-row">
+                        <div class="detail-label">End Date:</div>
+                        <div class="detail-value" id="studentEnd">August 31, 2023</div>
+                    </div>
+                    <div class="detail-row">
+                        <div class="detail-label">Supervisor:</div>
+                        <div class="detail-value" id="studentSupervisor">Jane Smith</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4>Evaluation</h4>
+                <p id="studentEvaluation">John has shown excellent progress in his internship, particularly in software development projects. He has demonstrated strong problem-solving skills and has contributed to two major projects during his time with us.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/partner.js"></script>
+
+</body>
+</html>

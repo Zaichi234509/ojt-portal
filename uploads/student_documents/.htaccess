@@ -1,0 +1,23 @@
+# Protect uploaded files
+# Allow only specific file types to be accessed
+
+<FilesMatch "\.(pdf|doc|docx|jpg|jpeg|png)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Deny access to PHP files
+<FilesMatch "\.php$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Enable file viewing in browser (not download)
+<IfModule mod_headers.c>
+    <FilesMatch "\.(pdf)$">
+        Header set Content-Disposition inline
+    </FilesMatch>
+</IfModule>

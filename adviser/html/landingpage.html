@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adviser Dashboard</title>
+    <link rel="stylesheet" href="../css/landingpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <img src="../image/plsplogo.jpg" alt="School Logo" class="logo-img">
+        </div>
+        
+        <div class="menu-item active">
+            <i class="fas fa-tachometer-alt"></i>
+            <a href="landingpage.html">Dashboard</a>
+        </div>
+        <div class="menu-item">
+            <i class="fas fa-chart-line"></i>
+            <a href="add-student.html">Add student</a>
+        </div>
+        <div class="menu-item">
+            <i class="fas fa-chart-line"></i>
+            <a href="monitor.html">Monitor</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Navigation -->
+        <div class="top-nav">
+            <h2>Student Monitoring Dashboard</h2>
+            <div class="profile">
+                <div class="profile-img">AJ</div>
+                <span>Adviser Jane</span>
+            </div>
+        </div>
+
+        <!-- Dashboard Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p>142</p>
+                <div class="gender-stats">
+                    <div class="gender male">
+                        <i class="fas fa-male"></i>
+                        <span>82</span>
+                    </div>
+                    <div class="gender female">
+                        <i class="fas fa-female"></i>
+                        <span>60</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Pre-Requirements Completed</h3>
+                <p>128</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 90%"></div>
+                </div>
+                <small>90% completion rate</small>
+            </div>
+            <div class="card">
+                <h3>Post-Requirements Completed</h3>
+                <p>94</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 66%"></div>
+                </div>
+                <small>66% completion rate</small>
+            </div>
+            <div class="card">
+                <h3>OJT 600 Hours Completed</h3>
+                <p>78</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 55%"></div>
+                </div>
+                <small>55% completion rate</small>
+            </div>
+        </div>
+
+        <!-- Student Table -->
+        <div class="student-table">
+            <h2>Student Progress Overview</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Name</th>
+                        <th>Pre-Req</th>
+                        <th>Post-Req</th>
+                        <th>OJT Hours</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ST2023001</td>
+                        <td>Alex Johnson</td>
+                        <td><span class="completion-badge completed"></span> Completed</td>
+                        <td><span class="completion-badge completed"></span> Completed</td>
+                        <td><span class="completion-badge completed"></span> 600/600</td>
+                        <td><span class="status on-track">On Track</span></td>
+                    </tr>
+                    <tr>
+                        <td>ST2023002</td>
+                        <td>Maria Garcia</td>
+                        <td><span class="completion-badge completed"></span> Completed</td>
+                        <td><span class="completion-badge pending"></span> In Progress</td>
+                        <td><span class="completion-badge pending"></span> 320/600</td>
+                        <td><span class="status needs-help">Needs Help</span></td>
+                    </tr>
+                    <tr>
+                        <td>ST2023003</td>
+                        <td>James Smith</td>
+                        <td><span class="completion-badge completed"></span> Completed</td>
+                        <td><span class="completion-badge not-started"></span> Not Started</td>
+                        <td><span class="completion-badge not-started"></span> 0/600</td>
+                        <td><span class="status at-risk">At Risk</span></td>
+                    </tr>
+                    <tr>
+                        <td>ST2023004</td>
+                        <td>Sarah Williams</td>
+                        <td><span class="completion-badge completed"></span> Completed</td>
+                        <td><span class="completion-badge completed"></span> Completed</td>
+                        <td><span class="completion-badge pending"></span> 450/600</td>
+                        <td><span class="status on-track">On Track</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
